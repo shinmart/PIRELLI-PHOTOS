@@ -14,6 +14,7 @@ PIRELLI WINTER SOTTOZERO 3.png
 cloudinary/PROFILE_QUAD-10_tuulbp.png
 cloudinary/PROFILE_QUAD-11_vut5gy.png
 cloudinary/PROFILE_QUAD-14_nmj6yw.png
+cloudinary/PROFILE_QUAD-15_gsrryn.png
 cloudinary/PROFILE_QUAD-16_yutgve.png
 cloudinary/PROFILE_QUAD-2_htdrfj.png
 cloudinary/PROFILE_QUAD-3_ib9lcz.png
